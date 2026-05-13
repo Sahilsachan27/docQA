@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792]
+   /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+
+4 0 obj
+<< /Length 844 >>
+stream
+BT
+/F1 20 Tf
+72 720 Td
+(Artificial Intelligence Overview) Tj
+/F1 12 Tf
+0 -30 Td
+(Artificial Intelligence AI is the simulation of human intelligence) Tj
+0 -18 Td
+(processes by machines especially computer systems. These processes) Tj
+0 -18 Td
+(include learning reasoning and self-correction.) Tj
+0 -30 Td
+(Key areas of AI include:) Tj
+0 -18 Td
+(1. Machine Learning - algorithms that improve through experience) Tj
+0 -18 Td
+(2. Natural Language Processing - understanding human language) Tj
+0 -18 Td
+(3. Computer Vision - interpreting visual information) Tj
+0 -18 Td
+(4. Robotics - designing intelligent machines) Tj
+0 -30 Td
+(Deep Learning is a subset of machine learning that uses neural) Tj
+0 -18 Td
+(networks with multiple layers. Popular frameworks include TensorFlow) Tj
+0 -18 Td
+(PyTorch and Keras.) Tj
+0 -30 Td
+(AI applications include virtual assistants like Siri and Alexa) Tj
+0 -18 Td
+(autonomous vehicles medical diagnosis fraud detection and) Tj
+0 -18 Td
+(recommendation systems used by Netflix and Spotify.) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000266 00000 n 
+0000001162 00000 n 
+
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1237
+%%EOF
